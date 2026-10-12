@@ -1,1 +1,0 @@
-I wrote an Arduino controller for your wall-painting machine, plus a README.md for the repo. I haven't compiled or tested it on hardware. Put wall_painter/wall_painter.ino and README.md 
