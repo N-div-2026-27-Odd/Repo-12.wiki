@@ -1,3 +1,7 @@
+
+<img width="847" height="552" alt="image" src="https://github.com/user-attachments/assets/e1414037-80f7-4b6e-9f2c-bed075fdb261" />
+
+
 # ED4-PA: Physical Architecture & Subsystem Interactions
 
 ## 1. Activity 2.2: Subsystem List
