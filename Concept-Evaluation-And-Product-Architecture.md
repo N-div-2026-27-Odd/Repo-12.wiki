@@ -24,3 +24,15 @@
 | *Score (+)* | &nbsp; | &nbsp; | *17* | *19* | *17* |
 | *Score (-)* | &nbsp; | &nbsp; | *13* | *16* | *18* |
 | *Total* | &nbsp; | &nbsp; | *4* | *3* | *-1* |
+ 
+
+5.2 Selected Design
+Selected design: Design 2 (Ultra-compact handheld machine with micro-piezo nozzle array)
+
+Design 2 got the highest Pugh total of 24, compared with 11 for Design 4, 0 for the reference Design 1 and -9 for Design 3. It scored better on the four most important objectives: finish quality, ease of use, portability and paint control. Its only weakness is higher component cost, which is outweighed by its performance and by being a compact, single-hand tool.
+
+5.3 Product Architecture
+Product Overview
+[Product Name]: Ultra-Compact Handheld Smart Wall Painting Machine
+
+A 30 cm, single-hand, battery-powered painting tool. It uses an AI camera and a precision nozzle array to paint walls evenly with less paint waste and less effort than a brush or roller. It is built from replaceable modules, so it can be customized for different clients and different jobs
