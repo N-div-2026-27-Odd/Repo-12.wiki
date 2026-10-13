@@ -2,7 +2,6 @@
 ### NEED STATEMENT
 This repository contains the engineering design documentation, problem definition framework, and functional breakdown for the *Automated Wall Painting Machine* project developed by Team - 12.
 
-## Project Definition & System Breakdown
 ### QUESTION AND ANSWER 
 | Q# | Question | Answer | Objective | Function |
 |:--:|---|---|---|---|
