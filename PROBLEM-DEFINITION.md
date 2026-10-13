@@ -1,8 +1,8 @@
-# TEAM Number - 12: Automated Wall Painting Machine
+# Automated Wall Painting Machine
 ### NEED STATEMENT
 This repository contains the engineering design documentation, problem definition framework, and functional breakdown for the *Automated Wall Painting Machine* project developed by Team - 12.
 
-### QUESTION AND ANSWER 
+### 3.1 QUESTION AND ANSWER 
 | Q# | Question | Answer | Objective | Function |
 |:--:|---|---|---|---|
 | 1 | What problem is identified? | Painting a wall by hand takes time and can produce uneven coverage over large areas. | Save time | Paint wall surface |
